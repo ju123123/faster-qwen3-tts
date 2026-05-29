@@ -1,6 +1,8 @@
 # Faster Qwen3-TTS
 
-Real-time Qwen3-TTS inference using CUDA graph capture. No Flash Attention, no vLLM, no Triton. Just `torch.cuda.CUDAGraph`. Supports both streaming and non-streaming generation.
+[English](README.md) | [中文](README_CN.md)
+
+Real-time Qwen3-TTS inference using CUDA graph capture. No Flash Attention required, no vLLM, no Triton. Just `torch.cuda.CUDAGraph`. Supports both streaming and non-streaming generation.
 
 ## Install
 
